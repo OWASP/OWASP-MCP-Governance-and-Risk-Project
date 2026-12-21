@@ -293,6 +293,7 @@ Tools that support governance evidence collection, third-party review, and conti
 | ToolHive (Stacklok)                     | [https://github.com/StacklokLabs/toolhive](https://github.com/StacklokLabs/toolhive)                                           | MCP server isolation and lifecycle          |
 | MCP Defender                            | [https://github.com/MCP-Defender/MCP-Defender](https://github.com/MCP-Defender/MCP-Defender)                                   | MCP-specific defense tooling                |
 | AI-Infra-Guard (Tencent)                | [https://github.com/Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard)                                         | AI infrastructure security scanning         |
+| [RugSnare](https://github.com/Paraphern/rugsnare) | [Project repository](https://github.com/Paraphern/rugsnare) | MCP tool-contract integrity and review evidence |
 
 
 ---
